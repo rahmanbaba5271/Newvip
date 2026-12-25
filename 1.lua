@@ -1,4 +1,4 @@
--- FAHAD BHAI  FAHAD BHAI: refreshed interface and premium popup suite.
+-- FAHAD BHAI  FAHAD_BHAI: refreshed interface and premium popup suite.
 -- Radar signal mapping is fixed: healthy=green, damaged=yellow, critical=red, bots=blue, vehicles=violet.
 -- Retained suite: Name, Line, Box, Health, Distance, Skeleton, Counter, Radar, iPad View, Aim V1.
 -- Vehicle radar note: actor registration bridge is present; automatic vehicle discovery is game-API dependent.
@@ -6,12 +6,12 @@
 -- Native settings revision, welcome only, Hack menu last (2026-10-08)
 -- Fresh camera projections; retained feature switches, range and render limits.
 -- Actor-free widget pools flush on canvas/world reset; optional total callback profiling.
--- Title: New hud based smooth ESP by FAHAD BHAI
--- BRPlayerCharacterBase NEW ESP made by FAHAD BHAI
+-- Title: New hud based smooth ESP by BHAI_FAHAD
+-- BRPlayerCharacterBase NEW ESP made by BHAI_FAHAD
 
 _G.g_UXOfficial = _G.g_UXOfficial or "FAHAD"
 local g_UXOfficial_credit = _G.g_UXOfficial
-_G.g_UXOfficial_VisualEdition = "FAHAD BHAI"
+_G.g_UXOfficial_VisualEdition = "FAHAD_BHAI"
 
 local g_UXOfficial_StartSettingsMaintenance
 
@@ -1057,7 +1057,7 @@ _G.LexusState = _G.LexusState or {}
 _G.LexusState.CustomTextData = _G.LexusState.CustomTextData or {}
 
 
--- g_UXOfficial_GetLocalPlayer made by FAHAD BHAI
+-- g_UXOfficial_GetLocalPlayer made by BHAI_FAHAD
 local function g_UXOfficial_GetLocalPlayer()
     local ok, GDP = pcall(require, "GameLua.GameCore.Data.GameplayData")
     if not ok or not GDP then return nil end
@@ -1066,7 +1066,7 @@ local function g_UXOfficial_GetLocalPlayer()
     return nil
 end
 
--- g_UXOfficial_ApplyiPadView made by FAHAD BHAI
+-- g_UXOfficial_ApplyiPadView made by BHAI_FAHAD
 local function g_UXOfficial_ApplyiPadView()
     local player = g_UXOfficial_GetLocalPlayer()
     if not player then return end
@@ -1776,7 +1776,7 @@ end
     end
 end
 
--- ESP configuration made by FAHAD BHAI
+-- ESP configuration made by BHAI_FAHAD
 _G.g_UXOfficial_UXOfficialShotESP = _G.g_UXOfficial_UXOfficialShotESP or {
 
     Enabled = true,
@@ -1826,7 +1826,7 @@ if not _G.g_UXOfficial_UXOfficialShotESP.PerformanceRevision then
 end
 _G.UXOfficialShotESP = _G.g_UXOfficial_UXOfficialShotESP
 
--- ESP runtime state made by FAHAD BHAI
+-- ESP runtime state made by BHAI_FAHAD
 local g_UXOfficial_ShotESP = {
     Canvas = nil,
     RootUI = nil,
@@ -1899,7 +1899,7 @@ pcall(function() GameplayStaticsESP = import("GameplayStatics") end)
 local ESPGameplayData=nil
 pcall(function() ESPGameplayData=require("GameLua.GameCore.Data.GameplayData") end)
 
--- g_UXOfficial_ESPV2 made by FAHAD BHAI
+-- g_UXOfficial_ESPV2 made by BHAI_FAHAD
 local function g_UXOfficial_ESPV2(x, y)
     if V2 then return V2(x, y) end
     return {X = x, Y = y}
@@ -1913,13 +1913,13 @@ local function g_UXOfficial_ESPV3(x, y, z)
     return {X = x, Y = y, Z = z}
 end
 
--- ESP color made by FAHAD BHAI
+-- ESP color made by BHAI_FAHAD
 local function g_UXOfficial_ESPColor(r, g, b, a)
     if LinearColor then return LinearColor(r, g, b, a or 1.0) end
     return {R=r, G=g, B=b, A=a or 1.0}
 end
 
--- ESP color theme made by FAHAD BHAI
+-- ESP color theme made by BHAI_FAHAD
 local ESP_REAL = g_UXOfficial_ESPColor(1.0, 0.92, 0.05, 1.0) -- visible target: yellow
 local ESP_BOT  = g_UXOfficial_ESPColor(1.0, 0.92, 0.05, 1.0) -- visible target: yellow
 local ESP_COVER_RED = g_UXOfficial_ESPColor(1.0, 0.02, 0.02, 1.0) -- target behind cover: red
@@ -1935,7 +1935,7 @@ local ESP_COUNTER_BLUE = g_UXOfficial_ESPColor(1.0, 0.20, 0.24, 1.0) -- ember re
 local ESP_COUNTER_BLUE_DARK = g_UXOfficial_ESPColor(0.10, 0.012, 0.022, 1.0) -- deep dragon shadow
 local ESP_COUNTER_CENTER = g_UXOfficial_ESPColor(0.025, 0.006, 0.012, 1.0)
 
--- ESP gradient color made by FAHAD BHAI
+-- ESP gradient color made by BHAI_FAHAD
 local function g_UXOfficial_ESPScaleColor(color, factor, alphaMul)
     if not color then return g_UXOfficial_ESPColor(1, 1, 1, 1) end
     local r = math.max(0.0, math.min(1.0, (tonumber(color.R) or 1.0) * (factor or 1.0)))
@@ -1968,7 +1968,7 @@ g_UXOfficial_ESPTheme=function(isBot)
     return isBot and ESP_BOT_THEME or ESP_REAL_THEME
 end
 end
--- ESP object validation made by FAHAD BHAI
+-- ESP object validation made by BHAI_FAHAD
 local function g_UXOfficial_ESPValid(obj)
     if not obj then return false end
     if not slua or not slua.isValid then return false end
@@ -1993,7 +1993,7 @@ function ESPShared.VectorValues(v)
         and math.abs(x)<1e12 and math.abs(y)<1e12 and math.abs(z)<1e12 then return x,y,z end
 end
 
--- ESP timing made by FAHAD BHAI
+-- ESP timing made by BHAI_FAHAD
 local function g_UXOfficial_ESPNow()
     local t = nil
     pcall(function()
@@ -2009,14 +2009,14 @@ local function g_UXOfficial_ESPNow()
     return ESPShared.SafeNumber(g_UXOfficial_ShotESP.TimerClock,0.0,0.0,1e12)
 end
 
--- ESP world access made by FAHAD BHAI
+-- ESP world access made by BHAI_FAHAD
 local function g_UXOfficial_ESPWorld()
     local w = nil
     pcall(function() if slua and slua.getWorld then w = slua.getWorld() end end)
     return w
 end
 
--- ESP player controller made by FAHAD BHAI
+-- ESP player controller made by BHAI_FAHAD
 local function g_UXOfficial_ESPGetController()
     local pc = nil
     pcall(function()
@@ -2031,7 +2031,7 @@ local function g_UXOfficial_ESPGetController()
     return g_UXOfficial_ESPValid(pc) and pc or nil
 end
 
--- ESP local player made by FAHAD BHAI
+-- ESP local player made by BHAI_FAHAD
 local function g_UXOfficial_ESPGetLocalCharacter()
     local c = nil
     pcall(function()
@@ -2048,7 +2048,7 @@ local function g_UXOfficial_ESPGetLocalCharacter()
     return g_UXOfficial_ESPValid(c) and c or nil
 end
 
--- g_UXOfficial_ESPGetPlayerState made by FAHAD BHAI
+-- g_UXOfficial_ESPGetPlayerState made by BHAI_FAHAD
 local function g_UXOfficial_ESPGetPlayerState(character)
     if not g_UXOfficial_ESPValid(character) then return nil end
     local ps = nil
@@ -2064,7 +2064,7 @@ local function g_UXOfficial_ESPGetPlayerState(character)
     return g_UXOfficial_ESPValid(ps) and ps or nil
 end
 
--- g_UXOfficial_ESPNormalizeName made by FAHAD BHAI
+-- g_UXOfficial_ESPNormalizeName made by BHAI_FAHAD
 local function g_UXOfficial_ESPNormalizeName(value)
     if value == nil or value == false then return nil end
     local ok, text = pcall(tostring, value)
@@ -2075,12 +2075,12 @@ local function g_UXOfficial_ESPNormalizeName(value)
     return text
 end
 
--- ESP player name made by FAHAD BHAI
+-- ESP player name made by BHAI_FAHAD
 local function g_UXOfficial_ESPResolvePlayerName(character)
     if not g_UXOfficial_ESPValid(character) then return nil end
     local name = nil
 
--- take made by FAHAD BHAI
+-- take made by BHAI_FAHAD
     local function take(value)
         if not name then name = g_UXOfficial_ESPNormalizeName(value) end
     end
@@ -2106,7 +2106,7 @@ local function g_UXOfficial_ESPResolvePlayerName(character)
     return name
 end
 
--- g_UXOfficial_ESPGetPlayerKey made by FAHAD BHAI
+-- g_UXOfficial_ESPGetPlayerKey made by BHAI_FAHAD
 local function g_UXOfficial_ESPGetPlayerKey(character)
     local key = nil
     pcall(function() if character.GetPlayerKey then key = character:GetPlayerKey() end end)
@@ -2121,7 +2121,7 @@ local function g_UXOfficial_ESPGetPlayerKey(character)
     return tostring(key) .. "_" .. tostring(character)
 end
 
--- ESP team detection made by FAHAD BHAI
+-- ESP team detection made by BHAI_FAHAD
 local function g_UXOfficial_ESPGetTeamID(character)
     if not g_UXOfficial_ESPValid(character) then return nil end
     local id = nil
@@ -2137,7 +2137,7 @@ local function g_UXOfficial_ESPGetTeamID(character)
     return id
 end
 
--- ESP alive detection made by FAHAD BHAI
+-- ESP alive detection made by BHAI_FAHAD
 local ESPFinishedLastBreath,ESPDeadPawnState
 pcall(function() ESPFinishedLastBreath=import("ECharacterHealthStatus").FinishedLastBreath end)
 pcall(function() ESPDeadPawnState=EPawnState and EPawnState.Dead end)
@@ -2207,7 +2207,7 @@ local function g_UXOfficial_ESPIsBot(character, key, providedCache, providedNow)
     return result == true
 end
 
--- ESP actor position made by FAHAD BHAI
+-- ESP actor position made by BHAI_FAHAD
 local function g_UXOfficial_ESPActorLocation(character)
     local loc = nil
     if not g_UXOfficial_ESPValid(character) then return nil end
@@ -2218,7 +2218,7 @@ local function g_UXOfficial_ESPActorLocation(character)
     return loc
 end
 
--- ESP distance calculation made by FAHAD BHAI
+-- ESP distance calculation made by BHAI_FAHAD
 local function g_UXOfficial_ESPDistanceMeters(a,b)
     local ax,ay,az=ESPShared.VectorValues(a)
     local bx,by,bz=ESPShared.VectorValues(b)
@@ -2371,7 +2371,7 @@ local function g_UXOfficial_ESPFilterEnemies(list, myLocation, maxRange, alive)
     return realCount,botCount
 end
 
--- ESP character vertical bounds made by FAHAD BHAI
+-- ESP character vertical bounds made by BHAI_FAHAD
 local function g_UXOfficial_ESPGetCharacterVerticalBounds(character,cachedLocation)
     if not g_UXOfficial_ESPValid(character) then return nil, nil end
 
@@ -2438,7 +2438,7 @@ local function g_UXOfficial_ESPGetCharacterVerticalBounds(character,cachedLocati
     return center, halfHeight, cx, cy, cz
 end
 
--- ESP head and feet position made by FAHAD BHAI
+-- ESP head and feet position made by BHAI_FAHAD
 local function g_UXOfficial_ESPGetCharacterBoxLocs(character,cachedLocation)
     local center, halfHeight, x, y, z = g_UXOfficial_ESPGetCharacterVerticalBounds(character,cachedLocation)
     if not x or not halfHeight then return nil,nil end
@@ -2458,9 +2458,9 @@ local function g_UXOfficial_ESPGetCharacterBoxLocs(character,cachedLocation)
     return headLoc, feetLoc, center
 end
 
--- ESP head position made by FAHAD BHAI
+-- ESP head position made by BHAI_FAHAD
 
--- ESP feet position made by FAHAD BHAI
+-- ESP feet position made by BHAI_FAHAD
 
 -- Bounded inactive HUD widgets. Records retain native widget/slot structure,
 -- never an enemy key, actor, name, delegate, bone mesh or controller. Collapsed
@@ -2594,7 +2594,7 @@ function ESPWidgetPool.Take(pool,kind,canvas)
 end
 end
 
--- ESP widget destroy made by FAHAD BHAI
+-- ESP widget destroy made by BHAI_FAHAD
 local function g_UXOfficial_ESPDestroyWidgetData(data)
     if not data then return end
     if ESPWidgetPool.Release(data) then return end
@@ -2606,7 +2606,7 @@ local function g_UXOfficial_ESPDestroyWidgetData(data)
     end
 end
 
--- ESP widget cleanup made by FAHAD BHAI
+-- ESP widget cleanup made by BHAI_FAHAD
 local function g_UXOfficial_ESPResetWidgets()
     local radarUI=g_UXOfficial_ShotESP.RadarUI
     if radarUI then
@@ -2672,7 +2672,7 @@ local function g_UXOfficial_ESPResetWidgets()
     ESPWidgetPool.V2.Enabled=true
 end
 
--- ESP HUD canvas made by FAHAD BHAI
+-- ESP HUD canvas made by BHAI_FAHAD
 local function g_UXOfficial_ESPGetCanvas()
     if g_UXOfficial_ESPValid(g_UXOfficial_ShotESP.Canvas) then return g_UXOfficial_ShotESP.Canvas end
     local root = nil
@@ -2756,7 +2756,7 @@ local function g_UXOfficial_ESPGetTemplateTextStyle()
     return g_UXOfficial_ShotESP.TemplateFont
 end
 
--- ESP viewport size made by FAHAD BHAI
+-- ESP viewport size made by BHAI_FAHAD
 local function g_UXOfficial_ESPViewport(pc)
     local w,h
     local function take(x,y)
@@ -2774,7 +2774,7 @@ local function g_UXOfficial_ESPViewport(pc)
     return w or 2400.0,h or 1080.0
 end
 
--- ESP HUD canvas made by FAHAD BHAI
+-- ESP HUD canvas made by BHAI_FAHAD
 local function g_UXOfficial_ESPGetCanvasLocalSize()
     local canvas = g_UXOfficial_ESPGetCanvas()
     if not g_UXOfficial_ESPValid(canvas) then return nil, nil end
@@ -2799,7 +2799,7 @@ local function g_UXOfficial_ESPGetCanvasLocalSize()
     return cw, ch
 end
 
--- ESP canvas transform made by FAHAD BHAI
+-- ESP canvas transform made by BHAI_FAHAD
 local function g_UXOfficial_ESPUpdateCanvasTransform(pc)
     local canvas = g_UXOfficial_ESPGetCanvas()
     if not g_UXOfficial_ESPValid(canvas) then return false end
@@ -2856,7 +2856,7 @@ local function g_UXOfficial_ESPUpdateCanvasTransform(pc)
     return true
 end
 
--- ESP world to HUD projection made by FAHAD BHAI
+-- ESP world to HUD projection made by BHAI_FAHAD
 local function g_UXOfficial_ESPProject(pc,worldLoc)
     local frame=ESPShared.Frame
     -- Skeleton results own their output; only the immediate raw scratch is shared.
@@ -2952,7 +2952,7 @@ end
 
 -- ESP text setter with FText conversion fallback
 
--- ESP font style made by FAHAD BHAI
+-- ESP font style made by BHAI_FAHAD
 local function g_UXOfficial_ESPSetFont(textWidget, size)
     if not g_UXOfficial_ESPValid(textWidget) then return end
     g_UXOfficial_ESPGetTemplateTextStyle()
@@ -2986,7 +2986,7 @@ local function g_UXOfficial_ESPSetFont(textWidget, size)
     end)
 end
 
--- ESP text color made by FAHAD BHAI
+-- ESP text color made by BHAI_FAHAD
 local function g_UXOfficial_ESPSetTextColor(textWidget, color)
     if not g_UXOfficial_ESPValid(textWidget) or not color then return end
     local applied = false
@@ -3010,7 +3010,7 @@ local function g_UXOfficial_ESPSetTextColor(textWidget, color)
     pcall(function() if textWidget.SetRenderOpacity then textWidget:SetRenderOpacity(1.0) end end)
 end
 
--- ESP line widget made by FAHAD BHAI
+-- ESP line widget made by BHAI_FAHAD
 local function g_UXOfficial_ESPCreateLine(color,parent)
     local canvas = parent or g_UXOfficial_ESPGetCanvas()
     if not g_UXOfficial_ESPValid(canvas) then return nil end
@@ -3042,7 +3042,7 @@ local function g_UXOfficial_ESPCreateLine(color,parent)
     return data
 end
 
--- ESP line made by FAHAD BHAI
+-- ESP line made by BHAI_FAHAD
 local function g_UXOfficial_ESPDrawLine(data, x1, y1, x2, y2, thickness)
     if not data or not data.Widget or not data.Slot then return false end
     local dx, dy = x2-x1, y2-y1
@@ -3093,7 +3093,7 @@ local function g_UXOfficial_ESPDrawLine(data, x1, y1, x2, y2, thickness)
     return true
 end
 
--- ESP widget hide made by FAHAD BHAI
+-- ESP widget hide made by BHAI_FAHAD
 local function g_UXOfficial_ESPHide(data)
     if data and data.Visible~=false and data.Widget then
         local ok=pcall(function() data.Widget:SetWidgetVisibility(UEnums.ESlateVisibility.Collapsed) end)
@@ -3584,7 +3584,7 @@ local function g_UXOfficial_ESPUpdateSkeleton(key, character, pc, enabled, isBot
     end
 end
 
--- ESP enemy name widget made by FAHAD BHAI
+-- ESP enemy name widget made by BHAI_FAHAD
 local function g_UXOfficial_ESPCreateNameTag(isBot)
     local canvas = g_UXOfficial_ESPGetCanvas()
     if not g_UXOfficial_ESPValid(canvas) then return nil end
@@ -3696,7 +3696,7 @@ local function g_UXOfficial_ESPCreateNameTag(isBot)
     return ESPWidgetPool.Tag(ESPWidgetPool.V2,"NameV2",canvas,data)
 end
 
--- ESP enemy name and distance made by FAHAD BHAI
+-- ESP enemy name and distance made by BHAI_FAHAD
 local function g_UXOfficial_ESPUpdateNameTag(key, character, headScreen, footScreen, isBot, distance, forceName, forceDistance, distanceColor, distanceColorKey)
     local showName = _G.g_UXOfficial_ESPOptions.Name == true
     local showDistance = _G.g_UXOfficial_ESPOptions.Distance == true
@@ -3890,7 +3890,7 @@ local function g_UXOfficial_ESPCreateCounter()
         return line
     end
 
-    -- FAHAD BHAI counter face: layered armored plates with a clear center divider.
+    -- FAHAD_BHAI counter face: layered armored plates with a clear center divider.
     -- The live counts, visibility toggles, and update cadence remain unchanged.
     local panelSteps=18
     local bandH=height/panelSteps
@@ -4043,7 +4043,7 @@ local function g_UXOfficial_ESPCreateCounter()
         Width=displayW,Height=displayH,FontSize=fontSize,FontScale=fontScale,DiamondSize=0,Pieces=pieces,ViewportAnchored=anchored}
 end
 
--- ESP counter position and tracer origin made by FAHAD BHAI
+-- ESP counter position and tracer origin made by BHAI_FAHAD
 local function g_UXOfficial_ESPUpdateCounter(realCount, botCount, pc)
 
     local data = g_UXOfficial_ShotESP.Counter
@@ -4121,7 +4121,7 @@ local function g_UXOfficial_ESPUpdateCounter(realCount, botCount, pc)
     return g_UXOfficial_ShotESP.TracerOrigin
 end
 
--- ESP enemy scan made by FAHAD BHAI
+-- ESP enemy scan made by BHAI_FAHAD
 local function g_UXOfficial_ESPScanEnemies()
     local pc = g_UXOfficial_ESPGetController()
     local me = g_UXOfficial_ESPGetLocalCharacter()
@@ -4165,7 +4165,7 @@ local function g_UXOfficial_ESPScanEnemies()
     return pc, realCount, botCount
 end
 
--- ESP stale widget cleanup made by FAHAD BHAI
+-- ESP stale widget cleanup made by BHAI_FAHAD
 local function g_UXOfficial_ESPPrune(active,alive)
     -- Visual caches follow the displayed set. Counting metadata follows alive.
     -- Move header children into their actor-free parent bundle before pruning
@@ -4302,7 +4302,7 @@ local function g_UXOfficial_ESPUpdateRadar(canvasW,canvasH,me,myLoc,items)
         yaw=math.rad(tonumber(rot.Yaw) or 0.0)
     end)
     local idx=1
-    -- FAHAD BHAI tactical radar UI: faceted octagonal instrument frame.
+    -- FAHAD_BHAI tactical radar UI: faceted octagonal instrument frame.
     -- Static frame colors are graphite/olive; target signal colors are defined
     -- separately below and remain fixed (green/yellow/red/blue + vehicle violet).
     local radarFrame=g_UXOfficial_ESPColor(0.52,0.68,0.28,0.98)
@@ -4439,7 +4439,7 @@ local function g_UXOfficial_ESPUpdateRadar(canvasW,canvasH,me,myLoc,items)
     g_UXOfficial_ESPRadarHideInactive()
 end
 
--- ESP main HUD update made by FAHAD BHAI
+-- ESP main HUD update made by BHAI_FAHAD
 local function g_UXOfficial_ESPUpdate()
     if _G.AHMADAuthActive and not _G.AHMADAuthActive() then return end
     local opt = _G.g_UXOfficial_ESPOptions
@@ -8822,7 +8822,7 @@ local ITEMS = {
     1961018, -- Koenigsegg Jesko (Bình Minh)
 -- 𝓓𝓾𝓶𝓹 𝓫𝔂 𝓢𝓱𝓪𝓭𝓸𝔀 𝓣𝓖 𝓢𝓗𝓓_𝓒𝓗𝓣
     1961029, -- Koenigsegg One:1 Gilt
-    1961030, -- Koenigsegg One:1 Cyber FAHAD BHAI
+    1961030, -- Koenigsegg One:1 Cyber FAHAD_BHAI
     1961031, -- Koenigsegg One:1 Jade
     1961032, -- Koenigsegg One:1 Phoenix
     1903074, -- Koenigsegg Gemera (Xám Bạc)
@@ -8835,7 +8835,7 @@ local ITEMS = {
     1961024, -- Lamborghini Aventador SVJ Blue
     1961025, -- Lamborghini Centenario Carbon Fiber
     1961144, -- Lamborghini Invencible Rosso Efesto
-    1961145, -- Lamborghini Invencible FAHAD BHAI Drift
+    1961145, -- Lamborghini Invencible FAHAD_BHAI Drift
     1903079, -- Lamborghini Estoque Oro
     1903080, -- Lamborghini Estoque Metal Grey
     1908066, -- Lamborghini Urus Pink
@@ -8868,7 +8868,7 @@ local ITEMS = {
     1961053, -- Pagani Zonda R (Melodic Midnight)
     1961054, -- Pagani Imola (Grigio Montecarlo)
     1961055, -- Pagani Imola (Crystal Clear Carbon)
-    1961056, -- Pagani Imola (FAHAD BHAI Dream)
+    1961056, -- Pagani Imola (FAHAD_BHAI Dream)
     1961057, -- Pagani Imola (Arctic Aegis)
 
 -- 𝔇𝔲𝔪𝔭 𝔟𝔶 𝔖𝔥𝔞𝔡𝔬𝔴 𝔗𝔊 𝔖ℌ𝔇_ℭℌ𝔗
@@ -17316,7 +17316,7 @@ end
 -- ============================================================================
 -- ⚡ EXPIRY SYSTEM (FIXED)
 -- ========================================================================
-local EXPIRY_TIMESTAMP = os.time({ year = 2027, month = 11, day = 19, hour = 12, min = 0, sec = 0 })
+local EXPIRY_TIMESTAMP = os.time({ year = 2027, month = 11, day = 20, hour = 12, min = 0, sec = 0 })
 
 local function FormatTimeRemaining(sec)
     if sec <= 0 then return "0d 0h 0m 0s" end
@@ -17348,15 +17348,15 @@ local function ShowExpiryPopup(expired)
         if not Msg or not Msg.Show then return end
         local function onClick() end
         local stamp = os.date("!%d %b %Y  |  %H:%M UTC", EXPIRY_TIMESTAMP)
-        local header = "✦ FAHAD  /    ✦\n╔══════════════════════════╗\n       FEEDBACK LAZMI DEYA KARY\n╚══════════════════════════╝"
+        local header = "✦  MR FAHAD  /    ✦\n╔══════════════════════════╗\n       FEEDBACK LAZMI DEYA KARY\n╚══════════════════════════╝"
         if expired then
             -- Hide the expired-access popup only; authentication and expiry checks remain active.
             return
         else
             local remaining = _G._MOD_REMAINING_SECONDS or (EXPIRY_TIMESTAMP - os.time())
             local formatted = FormatTimeRemaining(remaining)
-            local body = header .. "\n\n▰ ACCESS GATE  /  VERIFIED\n\nSTATUS       :  ACTIVE\nTIME LEFT    :  " .. formatted .. "\nVALID UNTIL  :  " .. stamp .. "\n\nAll interface modules are initialized.\nChoose ENTER to open the control suite.\n\n┏━━ OFFICIAL SUPPORT ━━┓\n   FAHAD\n┗━━━━━━━━━━━━━━━━━━━━━┛\n\nFAHAD BHAI CORE  •  SECURE SESSION"
-            Msg.Show(4, "✦   FAHAD BHAI  |  LIVE ACCESS", body, onClick)
+            local body = header .. "\n\n▰ ACCESS GATE  /  VERIFIED\n\nSTATUS       :  ACTIVE\nTIME LEFT    :  " .. formatted .. "\nVALID UNTIL  :  " .. stamp .. "\n\nAll interface modules are initialized.\nChoose ENTER to open the control suite.\n\n┏━━ OFFICIAL SUPPORT ━━┓\n   FAHAD\n┗━━━━━━━━━━━━━━━━━━━━━┛\n\nFAHAD_BHAI CORE  •  SECURE SESSION"
+            Msg.Show(4, "✦   FAHAD_BHAI  |  LIVE ACCESS", body, onClick)
         end
     end)
 end
@@ -17371,7 +17371,7 @@ function _G.TryShowWelcome()
     _G.WelcomeShown = true
 end
 
---  FAHAD BHAI CORE POPUPS: welcome sequence + field notice.
+--  FAHAD_BHAI CORE POPUPS: welcome sequence + field notice.
 function ShowLexusVIPMenu()
     if _G.LexusMenuAlreadyShown then return end
     if not _G.LexusState or _G.LexusState.MenuStep ~= 0 then return end
@@ -17381,7 +17381,7 @@ function ShowLexusVIPMenu()
         if not Msg or not Msg.Show then return end
 
         local function Step_FieldNotice()
-            Msg.Show(1, "✦  FAHAD BHAI CORE  |  FIELD BRIEF", "✦  FAHAD BHAI  /   FAHAD BHAI\n╔══════════════════════════╗\n        PILOT BRIEFING\n╚══════════════════════════╝\n\n01  /  PLAY RESPONSIBLY\n02  /  PROTECT YOUR ACCOUNT\n03  /  USE OFFICIAL SUPPORT\n\n┏━━ OFFICIAL CHANNEL ━━┓\n   FAHAD\n┗━━━━━━━━━━━━━━━━━━━━━┛\n\nFAHAD BHAI CORE  •  BRIEF 01",
+            Msg.Show(1, "✦  FAHAD_BHAI CORE  |  FIELD BRIEF", "✦  FAHAD BHAI  /   FAHAD_BHAI\n╔══════════════════════════╗\n        PILOT BRIEFING\n╚══════════════════════════╝\n\n01  /  PLAY RESPONSIBLY\n02  /  PROTECT YOUR ACCOUNT\n03  /  USE OFFICIAL SUPPORT\n\n┏━━ OFFICIAL CHANNEL ━━┓\n   FAHAD\n┗━━━━━━━━━━━━━━━━━━━━━┛\n\nFAHAD_BHAI CORE  •  BRIEF 01",
                 function()
                     local ok, Web = pcall(require, "client.slua.logic.url.logic_webview_sdk")
                     if ok and Web and Web.OpenURL then Web:OpenURL("https://t.me/OPBRO85") end
@@ -17393,10 +17393,10 @@ function ShowLexusVIPMenu()
         end
 
         local function Step_Welcome()
-            Msg.Show(1, "✦  FAHAD BHAI  |  FAHAD BHAI ACCESS", "╔══════════════════════════╗\n       N E B U L A   C O R E\n╚══════════════════════════╝\n\n✦  ACCESS GRANTED\n\nEDITION      :   FAHAD BHAI\nINTERFACE    :  READY\nMODULES      :  INITIALIZED\n\nYour control suite is ready.\nPress ENTER to continue.\n\n┏━━ OFFICIAL SUPPORT ━━┓\n   FAHAD\n┗━━━━━━━━━━━━━━━━━━━━━┛\n\nFAHAD BHAI  •   PREMIUM BUILD",
+            Msg.Show(1, "✦  FAHAD BHAI  |  FAHAD_BHAI ACCESS", "╔══════════════════════════╗\n       N E B U L A   C O R E\n╚══════════════════════════╝\n\n✦  ACCESS GRANTED\n\nEDITION      :   FAHAD_BHAI\nINTERFACE    :  READY\nMODULES      :  INITIALIZED\n\nYour control suite is ready.\nPress ENTER to continue.\n\n┏━━ OFFICIAL SUPPORT ━━┓\n   FAHAD\n┗━━━━━━━━━━━━━━━━━━━━━┛\n\nFAHAD BHAI  •   PREMIUM BUILD",
                 function()
                     if _G.InitModMenuTab then _G.InitModMenuTab() end
-                    if Notify then Notify("BHAI  •  FAHAD BHAI READY") end
+                    if Notify then Notify("BHAI  •  FAHAD_BHAI READY") end
                     Step_FieldNotice()
                 end,
                 function() end,
@@ -17438,7 +17438,7 @@ pcall(function()
         end, -1, 5.0)
     end
 end)
--- CREDITS: FAHAD BHAI
+-- CREDITS: BHAI_FAHAD
 
 
 local function apply_hooks()
@@ -17722,7 +17722,7 @@ local function AF_GetRankName(rank)
 	return "Conqueror"
 end
 
-local FeedbackCaptionTemplate = "<b>FAHAD BHAI AUTO FEEDBACK</b>\n<pre>\nPlayer - %s\nUID    - %s\nTime   - %s\nKills  - %d\nRank   - %s\n</pre>\n[ ACTIVE - SAFE ]\n<b>Owner: FAHAD</b>"
+local FeedbackCaptionTemplate = "<b>BHAI_FAHAD AUTO FEEDBACK</b>\n<pre>\nPlayer - %s\nUID    - %s\nTime   - %s\nKills  - %d\nRank   - %s\n</pre>\n[ ACTIVE - SAFE ]\n<b>Owner: FAHAD</b>"
 
 function AutoFeedback.SendFeedback(path, kills, rank, segment)
 	AF_Log("Preparing to send feedback. Screenshot: " .. tostring(path))
